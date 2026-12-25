@@ -56,3 +56,13 @@ The workflow at `.github/workflows/ci.yml` runs on pushes and pull requests to `
 
 Remove the `hello@example.com` placeholder or replace it with a public contact address you chose. Do not include offer letters, credentials, account IDs, private keys, or other private information.
 
+
+## Optional: publish the image to Docker Hub
+
+If you have Docker Desktop and a Docker Hub account, sign in and publish the local image. Replace `YOUR_DOCKERHUB_USERNAME` with your Docker Hub username; do not put a password or access token in the command or README.
+
+```sh
+docker login -u YOUR_DOCKERHUB_USERNAME
+docker tag internship-portfolio:latest YOUR_DOCKERHUB_USERNAME/internship-portfolio:latest
+docker push YOUR_DOCKERHUB_USERNAME/internship-portfolio:latest
+```
