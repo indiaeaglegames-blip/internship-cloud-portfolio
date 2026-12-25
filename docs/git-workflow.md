@@ -28,3 +28,7 @@ If the GitHub repository was initialized with a README separately, clone that re
 
 The branch exercise is documented here so each command and the merge can be repeated during the Week 2 module.
 
+
+## Branch exercise checkpoint
+
+This documentation change was submitted from `docs/git-branch-practice` and merged into `main` through a pull request, demonstrating a feature-branch workflow.
