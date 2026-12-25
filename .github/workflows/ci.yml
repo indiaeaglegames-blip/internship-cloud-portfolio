@@ -1,0 +1,32 @@
+name: Build and smoke test website
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  website:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Build website container
+        run: docker build --tag internship-portfolio:${{ github.sha }} .
+      - name: Start website container
+        run: docker run --detach --rm --name portfolio-check --publish 8080:8080 internship-portfolio:${{ github.sha }}
+      - name: Smoke test HTTP response and page title
+        run: |
+          for attempt in {1..15}; do
+            if curl --fail --silent http://127.0.0.1:8080/ > page.html; then break; fi
+            sleep 1
+          done
+          grep -q '<title>Veeresh | Cloud Learning Portfolio</title>' page.html
+      - name: Stop website container
+        if: always()
+        run: docker stop portfolio-check || true
+
