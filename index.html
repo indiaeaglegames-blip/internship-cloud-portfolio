@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A learning portfolio documenting cloud, Git, Docker, and automation practice.">
+  <meta name="theme-color" content="#0b1220">
+  <title>Veeresh | Cloud Learning Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Veeresh home"><span class="brand-mark">V</span><span>VEERESH<span class="brand-dot">.</span></span></a>
+    <nav aria-label="Main navigation">
+      <a href="#work">Projects</a><a href="#path">Learning path</a><a class="nav-cta" href="#contact">Say hello <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> B.Tech Computer Science · Learning by building</p>
+        <h1>Curious about the cloud.<br><span>Ready to build.</span></h1>
+        <p class="hero-summary">I’m Veeresh, a computer science student exploring cloud deployment, version control, containers, and automation through practical projects.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a><a class="button button-quiet" href="#path">My learning path</a></div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a cloud deployment pipeline">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="cloud-card"><div class="cloud-icon">☁</div><strong>Build → Ship → Learn</strong><span>Small steps. Real systems.</span><div class="mini-nodes"><i></i><i></i><i></i><b>↗</b></div></div>
+        <span class="float-tag tag-git">&lt;/&gt; Git</span><span class="float-tag tag-docker">▣ Docker</span><span class="float-tag tag-aws">AWS</span>
+      </div>
+    </section>
+    <section class="intro-strip"><div><span class="strip-number">01</span><span>Build practical foundations</span></div><div><span class="strip-number">02</span><span>Document what I learn</span></div><div><span class="strip-number">03</span><span>Improve one iteration at a time</span></div></section>
+    <section class="section work-section" id="work">
+      <div class="section-heading"><div><p class="eyebrow">SELECTED PRACTICE</p><h2>Projects with a purpose.</h2></div><p>One learning path across cloud hosting, source control, containers, and CI.</p></div>
+      <div class="project-grid">
+        <article class="project-card project-featured"><div class="card-top"><span class="project-index">01 / CLOUD</span><span class="card-arrow">↗</span></div><div class="project-visual visual-cloud"><div class="cloud-window"><div class="window-dots"><i></i><i></i><i></i></div><div class="window-cloud">☁</div><div class="window-line line-wide"></div><div class="window-line"></div><div class="window-button"></div></div><span class="visual-label">STATIC SITE · AWS</span></div><h3>Cloud hosted portfolio</h3><p>A lightweight static site prepared for hosting on Amazon S3. The focus: simple delivery, clear documentation, and careful resource cleanup.</p><div class="tag-row"><span>Amazon S3</span><span>HTML / CSS</span><span>Cloud basics</span></div></article>
+        <article class="project-card"><div class="card-top"><span class="project-index">02 / VERSION CONTROL</span><span class="card-arrow">↗</span></div><div class="project-visual visual-git"><div class="branch branch-main"><i></i><i></i><i></i></div><div class="branch branch-side"><i></i><i></i></div><div class="merge-line"></div><span class="git-label">main</span><span class="git-label side-label">feature</span></div><h3>Git workflow practice</h3><p>Practice commits, branches, a small change, and a merge. See <code>docs/git-workflow.md</code> for the exercise.</p><div class="tag-row"><span>Git</span><span>GitHub</span><span>README</span></div></article>
+        <article class="project-card"><div class="card-top"><span class="project-index">03 / CONTAINERS</span><span class="card-arrow">↗</span></div><div class="project-visual visual-docker"><div class="container-stack"><div class="container-row"><i></i><i></i><i></i></div><div class="container-row"><i></i><i></i><i></i></div><div class="container-base"></div></div><span class="docker-whale">▰</span></div><h3>Container ready website</h3><p>A small Nginx container serves the same static portfolio locally, making the runtime repeatable.</p><div class="tag-row"><span>Dockerfile</span><span>Nginx</span><span>Port 8080</span></div></article>
+        <article class="project-card"><div class="card-top"><span class="project-index">04 / AUTOMATION</span><span class="card-arrow">↗</span></div><div class="project-visual visual-actions"><div class="workflow-box"><span class="workflow-check">✓</span><div><b>CI workflow</b><small>Build and smoke test</small></div><span class="workflow-run">success</span></div><div class="workflow-line"></div><div class="workflow-box workflow-next"><span class="workflow-icon">▣</span><div><b>Docker image</b><small>Build on every push</small></div></div></div><h3>GitHub Actions pipeline</h3><p>On each push, the workflow builds the container and checks that the website responds over HTTP.</p><div class="tag-row"><span>GitHub Actions</span><span>CI</span><span>Smoke test</span></div></article>
+      </div>
+    </section>
+    <section class="path-section" id="path"><div class="path-inner"><div><p class="eyebrow">HOW I’M LEARNING</p><h2>Progress is a practice.</h2><p class="path-copy">I’m building a foundation in modern software delivery, one small and explainable step at a time.</p><a class="text-link" href="#contact">Connect with me <span aria-hidden="true">↗</span></a></div><ol class="path-list"><li><span class="path-count">01</span><div><h3>Host</h3><p>Learn how static files can be delivered from cloud storage.</p></div><span class="path-tech">AWS · S3</span></li><li><span class="path-count">02</span><div><h3>Collaborate</h3><p>Track changes and work safely with branches.</p></div><span class="path-tech">Git · GitHub</span></li><li><span class="path-count">03</span><div><h3>Package</h3><p>Run a consistent web server in a container.</p></div><span class="path-tech">Docker</span></li><li><span class="path-count">04</span><div><h3>Automate</h3><p>Build and verify changes automatically.</p></div><span class="path-tech">Actions · CI</span></li></ol></div></section>
+    <section class="contact-section" id="contact"><p class="eyebrow">OPEN TO LEARNING</p><h2>Good work starts with a question.</h2><p>I’m interested in cloud computing, software engineering, and thoughtful collaboration.</p><a class="button button-primary" href="mailto:hello@example.com">Email me <span aria-hidden="true">↗</span></a><small class="contact-note">Replace this placeholder email with your preferred public contact before publishing.</small></section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="#top"><span class="brand-mark">V</span><span>VEERESH<span class="brand-dot">.</span></span></a><span>Learning in public, one project at a time.</span><span>© <span id="year"></span> Veeresh</span></footer>
+</body>
+</html>
+
